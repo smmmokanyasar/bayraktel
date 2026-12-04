@@ -1,0 +1,3 @@
+# Test yayını — arama motorlarına kapalı
+User-agent: *
+Disallow: /
